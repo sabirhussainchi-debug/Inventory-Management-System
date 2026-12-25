@@ -1,0 +1,45 @@
+body:has(.lp) main{max-width:none;margin:0;padding:0}
+main:has(.lp)>.msg{position:fixed;top:16px;right:16px;z-index:5;color:#fff;box-shadow:0 8px 24px #0004}
+
+.lp{display:grid;grid-template-columns:1.15fr 1fr;min-height:100vh;background:#f1f5fd;color:#0b1f4d}
+.lp-brand{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px;
+  text-align:center;color:#fff;
+  background:linear-gradient(160deg,#06142ee6,#0b2559bf),url('warehouse.jpg') center/cover,#0b2559}
+.lp-logo{font-size:64px;color:#60a5fa}
+.lp-brand h1{margin:16px 0 0;font-size:clamp(34px,4vw,52px)}
+.lp-brand h1 span{color:#3b92ff}
+.lp-brand em{color:#bfdbfe;letter-spacing:2px}
+.lp-brand ul{list-style:none;padding:0;margin-top:36px;text-align:left}
+.lp-brand li{display:flex;align-items:center;gap:14px;margin:16px 0}
+.lp-brand li i{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#1668e3}
+
+.lp-panel{display:flex;align-items:center;justify-content:center;padding:24px}
+.lp-card{width:100%;max-width:420px;display:flex;flex-direction:column;gap:16px;padding:38px;
+  border-radius:20px;background:#fff;box-shadow:0 24px 60px #1e3a8a21;text-align:center}
+.lp-card h2,.lp-card p{margin:0}
+.lp-card p{color:#64748b}
+.lp-avatar{align-self:center;display:grid;place-items:center;width:72px;height:72px;border-radius:50%;
+  background:#1668e3;color:#fff;font-size:30px}
+
+.lp-field{display:flex;align-items:center;gap:12px;padding:0 14px;border:1px solid #cbd5e1;border-radius:12px;
+  color:#475569;transition:.2s}
+.lp-field:focus-within{border-color:#1668e3;box-shadow:0 0 0 4px #1668e324;color:#1668e3}
+.lp-field input{flex:1;min-width:0;padding:14px 0;border:0;background:none;color:#0b1f4d;outline:none!important}
+.lp-field.invalid{border-color:#dc2626}
+.lp-card small{display:block;margin-top:4px;text-align:left;color:#dc2626}
+.lp-card #toggle{padding:6px;background:none;color:#64748b}
+.lp-card #toggle:hover{transform:none;box-shadow:none;color:#1668e3}
+
+.lp-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px}
+.lp-row input{width:16px;height:16px;padding:0;vertical-align:-3px;accent-color:#1668e3}
+.lp-card a{color:#1668e3;font-weight:600}
+.lp-card a:hover{text-decoration:underline}
+.lp-card .lp-submit{padding:15px;background:linear-gradient(90deg,#0b5ed7,#2f8bff)}
+
+@media(max-width:850px){
+  .lp{grid-template-columns:1fr}
+  .lp-brand{padding:28px 20px}
+  .lp-brand ul,.lp-brand em{display:none}
+  .lp-logo{font-size:40px}
+  .lp-card{padding:26px}
+}
